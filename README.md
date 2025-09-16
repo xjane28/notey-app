@@ -1,18 +1,18 @@
-# Notey 📝
+# Notey 
 
 A modern, real-time note-taking application built with React, Node.js, and PostgreSQL.
 
-## ✨ Features
+##  Features
 
-- **📝 Create & Manage Notes** - Write, edit, and organize your thoughts
-- **❤️ Like System** - Like/unlike notes with real-time updates
-- **👤 User Authentication** - Secure registration and login
-- **🖼️ Profile Management** - Upload profile pictures and manage your account
-- **📱 Responsive Design** - Works seamlessly on all devices
-- **⚡ Real-time Updates** - Live updates via WebSocket connections
-- **🔒 Secure Authentication** - JWT-based auth with httpOnly cookies
+- ** Create & Manage Notes** - Write, edit, and organize your thoughts
+- ** Like System** - Like/unlike notes with real-time updates
+- ** User Authentication** - Secure registration and login
+- ** Profile Management** - Upload profile pictures and manage your account
+- ** Responsive Design** - Works seamlessly on all devices
+- ** Real-time Updates** - Live updates via WebSocket connections
+- ** Secure Authentication** - JWT-based auth with httpOnly cookies
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Prerequisites
 - Node.js (v18 or higher)
@@ -105,7 +105,7 @@ CLOUDINARY_API_SECRET=your-api-secret
 
 *Note: For the Cloudinary variables, you will need to create a free Cloudinary account*
 
-## 🔐 Security Features
+##  Security Features
 
 - **JWT authentication** with httpOnly cookies
 - **Password hashing** with bcrypt
