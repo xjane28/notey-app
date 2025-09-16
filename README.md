@@ -4,13 +4,13 @@ A modern, real-time note-taking application built with React, Node.js, and Postg
 
 ##  Features
 
-- ** Create & Manage Notes** - Write, edit, and organize your thoughts
-- ** Like System** - Like/unlike notes with real-time updates
-- ** User Authentication** - Secure registration and login
-- ** Profile Management** - Upload profile pictures and manage your account
-- ** Responsive Design** - Works seamlessly on all devices
-- ** Real-time Updates** - Live updates via WebSocket connections
-- ** Secure Authentication** - JWT-based auth with httpOnly cookies
+-  Create & Manage Notes - Write, edit, and organize your thoughts
+-  Like System - Like/unlike notes with real-time updates
+-  User Authentication - Secure registration and login
+-  Profile Management - Upload profile pictures and manage your account
+-  Responsive Design - Works seamlessly on all devices
+-  Real-time Updates - Live updates via WebSocket connections
+-  Secure Authentication - JWT-based auth with httpOnly cookies
 
 ##  Getting Started
 
